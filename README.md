@@ -27,7 +27,7 @@ My ultimate goal is to return to Bangladesh as a **Professor** after completing 
 
 ### 🤝 Connect with Me
 * **GitHub:** [@MNR-Eftee](https://github.com/MNR-Eftee)
-* **Email:** [Your Professional Email]
+* **Email:** [manzarnurrahman@gamil.com]
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MNR-Eftee&show_icons=true&locale=en&layout=compact" alt="MNR-Eftee Langs" />
