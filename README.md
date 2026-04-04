@@ -7,7 +7,7 @@ I am a graduate of **Ahsanullah University of Science and Technology (AUST)**, B
 
 ### 🎓 Academic Research & Milestone
 * **Undergraduate Thesis:** Developed a specialized system for **Bangla Dialect to Standard Bangla Translation**. This project focused on Natural Language Processing (NLP) to bridge communication gaps within regional dialects.
-* **Status:** Recently graduated and preparing for an **MSc in the UK**, with long-term goals for a **PhD in the USA**.
+* **Status:** Recently graduated and preparing for an **MSc in the USA**, with long-term goals for a **PhD in the USA**.
 
 ### 🌱 Currently Exploring
 * **Machine Learning:** Building foundations in **TensorFlow** and **NLP** (inspired by my thesis work).
