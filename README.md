@@ -1,35 +1,35 @@
-<h1 align="center">Hi 👋, I'm MD. Manzar Nur Rahman</h1>
-<h3 align="center"><b>💻 B.Sc. in Computer Science & Engineering (AUST) | Full Stack Developer</b></h3>
+# Hi 👋, I'm Md. Manzar Nur Rahman
 
-I am a graduate of **Ahsanullah University of Science and Technology (AUST)**, Bangladesh. I am passionate about building efficient software solutions and am currently expanding my expertise into AI and Machine Learning.
+**B.Sc. in Computer Science & Engineering (AUST) | AI & NLP Researcher**  
+*Research Interests: Natural Language Processing (NLP), Low-Resource Language Modeling, Medical AI & Clinical Machine Learning*
 
----
-
-### 🎓 Academic Research & Milestone
-* **Undergraduate Thesis:** Developed a specialized system for **Bangla Dialect to Standard Bangla Translation**. This project focused on Natural Language Processing (NLP) to bridge communication gaps within regional dialects.
-* **Status:** Recently graduated and preparing for an **MSc in the USA**, with long-term goals for a **PhD in the USA**.
-
-### 🌱 Currently Exploring
-* **Machine Learning:** Building foundations in **TensorFlow** and **NLP** (inspired by my thesis work).
-* **Computer Vision:** Learning **OpenCV** for image analysis and recognition.
-* **IoT:** Experimenting with **Arduino** for hardware-software integration.
-
-### 🛠️ Technical Stack
-* **Web:** React.js, JavaScript (ES6+), Node.js, Express, MongoDB.
-* **Mobile & Desktop:** Native Android (Java/Kotlin), C#, Python.
-* **Databases:** SQL (PostgreSQL, MySQL, MSSQL).
-* **Tools:** Git, Linux, Figma, Firebase.
-
-### 🎯 Career Objective
-My ultimate goal is to return to Bangladesh as a **Professor** after completing my higher education abroad, to help shape the future of CSE education in my home country.
+I am a Computer Science and Engineering graduate from Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh. My research focuses on building transformer-based NLP pipelines for low-resource languages and machine learning models for clinical risk prediction using large-scale electronic health records (EHR). I am currently seeking **Fall 2027 PhD / funded graduate research opportunities** in the United States, with the long-term goal of returning to Bangladesh as a university professor.
 
 ---
 
-### 🤝 Connect with Me
+### 🔬 Selected Research Works
+
+* **Obhishondhi: Two-Stage Framework for Bangla Regional Dialects** *(Undergraduate Thesis)*  
+  Architected a unified NLP pipeline for identifying 12 regional Bangla dialects and translating utterances into normalized Standard Bangla. Fine-tuned **BanglaBERT-Base** (87.87% accuracy, 0.88 macro F1) and **BanglaT5 / mT5** (up to 73.38 BLEU) on a custom parallel corpus across 10+ dialect regions.
+* **Analyzing ICU Patient Survival Rates and Mortality Risk Assessment** *(Clinical ML)*  
+  Built a dual-model predictive framework on the **GOSSIS dataset (91,713 ICU patient records)** using Robust Scaling, Random Under-sampling, and a soft-voting ensemble (**XGBoost, CatBoost, Random Forest, Logistic Regression**), achieving a **90.04% ROC-AUC**.
+* **Domain-Specific Sentiment Analysis & Corpus Engineering for Traditional Bengali Cuisine** *(NLP & Data Engineering)*  
+  Engineered `FoodpandaScraper` using Python, **Playwright**, and Chrome DevTools Protocol (CDP) alongside a multi-stage Bengali Unicode denoising pipeline to construct a culturally grounded sentiment dataset across nine Dhaka zones.
+* **Temporal & Causal Sepsis Risk Prediction** *(Ongoing Research)*  
+  Designing deep temporal sequence modeling pipelines on the PhysioNet 2019 Sepsis Dataset for early clinical onset detection.
+
+---
+
+### 🛠️ Technical & Research Stack
+
+* **ML & Deep Learning:** PyTorch, TensorFlow, Keras, Hugging Face Transformers, Scikit-learn, XGBoost, CatBoost
+* **NLP & Data Engineering:** Playwright (CDP), Pandas, NumPy, Unicode Normalization, Corpus Curation
+* **Languages:** Python, C, C++, Java, C#, MATLAB, SQL
+* **Databases & Tools:** MySQL, Oracle SQL Plus, MS SQL Server, Git, GitHub, LaTeX (Overleaf), Linux, ASP.NET
+
+---
+
+### 📫 Connect with Me
+
+* **Email:** [manzarnurrahman@gmail.com](mailto:manzarnurrahman@gmail.com)
 * **GitHub:** [@MNR-Eftee](https://github.com/MNR-Eftee)
-* **Email:** [manzarnurrahman@gamil.com]
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MNR-Eftee&show_icons=true&locale=en&layout=compact" alt="MNR-Eftee Langs" />
-  <img src="https://github-readme-stats.vercel.app/api?username=MNR-Eftee&show_icons=true&locale=en" alt="MNR-Eftee Stats" />
-</p>
