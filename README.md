@@ -3,7 +3,7 @@
 **B.Sc. in Computer Science & Engineering (AUST) | AI & NLP Researcher**  
 *Research Interests: Natural Language Processing (NLP), Low-Resource Language Modeling, Medical AI & Clinical Machine Learning*
 
-I am a Computer Science and Engineering graduate from Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh. My research focuses on building transformer-based NLP pipelines for low-resource languages and machine learning models for clinical risk prediction using large-scale electronic health records (EHR). I am currently seeking **Fall 2027 PhD / funded graduate research opportunities** in the United States, with the long-term goal of returning to Bangladesh as a university professor.
+I am a Computer Science and Engineering graduate from Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh. My research focuses on building transformer-based NLP pipelines for low-resource languages and machine learning models for clinical risk prediction using large-scale electronic health records (EHR). I am currently seeking **PhD / funded graduate research opportunities** in the United States, with the long-term goal of returning to Bangladesh as a university professor.
 
 ---
 
